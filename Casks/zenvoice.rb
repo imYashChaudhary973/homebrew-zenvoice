@@ -1,8 +1,8 @@
 cask "zenvoice" do
-  version "2.0.1"
-  sha256 "22e3246e3b6741f85b7a7891f8eac4191bbfd27e3e31761a7007a5d6a595b3dc"
+  version "2.0.2"
+  sha256 "91560135f34513bb8da4ac647151129888e42297cb9a61f17c1d741bfbb0e37b"
 
-  url "https://getzenvoice.com/download/ZenVoice-2.0.1-46.dmg"
+  url "https://getzenvoice.com/download/ZenVoice-2.0.2-47.dmg"
   name "ZenVoice"
   desc "Offline dictation with local speech models"
   homepage "https://getzenvoice.com"
