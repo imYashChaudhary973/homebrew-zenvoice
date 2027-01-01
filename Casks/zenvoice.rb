@@ -1,6 +1,6 @@
 cask "zenvoice" do
-  version "3.0.0,48"
-  sha256 "3e3c9da8a2ba749ed1e1d0bda08b034dc0f1c7d483b157e64691aeccbe465f1d"
+  version "3.0.1,49"
+  sha256 "2a8a834405753f86bc637309686c32c01596af7d9e80db15b34fa7bef3345f80"
 
   url "https://getzenvoice.com/download/ZenVoice-#{version.csv.first}-#{version.csv.second}.dmg"
   name "ZenVoice"
